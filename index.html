@@ -23,24 +23,34 @@
   </nav>
 
   <header>
-    <h1>Hi, I'm <span>Suryansh Pratap Singh</span></h1>
-    <p>AI/ML Engineer · Computer Science Undergraduate</p>
-    <div class="hero-links">
-      <a href="https://github.com/suryansh173/" target="_blank">GitHub</a>
-      <a href="https://huggingface.co/suryansh173" target="_blank">Hugging Face Hub</a>
-      <a href="https://leetcode.com/u/suryansh173/" target="_blank">LeetCode</a>
-      <a href="www.linkedin.com/in/suryansh-pratap-singh-a37464288" target="_blank">LinkedIn</a>
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Suryansh Pratap Singh</span></h1>
+      <p>AI/ML Engineer · Computer Science Undergraduate</p>
+      <div class="hero-actions">
+        <a href="Resume_Suryansh.pdf" download class="btn-primary">Download CV</a>
+      </div>
+      <div class="hero-links">
+        <a href="https://github.com/suryansh173" target="_blank">GitHub</a>
+        <a href="https://huggingface.co/suryansh173" target="_blank">Hugging Face</a>
+        <a href="https://leetcode.com/suryansh173" target="_blank">LeetCode</a>
+        <a href="www.linkedin.com/in/suryans173a37464288/" target="_blank">LinkedIn</a>
+      </div>
     </div>
-  </header>
+    <div class="hero-photo">
+      <img src="profile_photo.jpeg" alt="Suryansh Pratap Singh">
+    </div>
+  </div>
+</header>
 
   <main>
 
-    <section id="about">
+    <section id="about" class="fade-in">
       <h2>About me</h2>
       <p>Computer Science undergraduate at Jaypee University of Engineering and Technology, specializing in Machine Learning and Deep Learning. I have hands-on experience in transformer-based NLP, remote sensing, and end-to-end ML pipelines covering sentiment analysis, autoregressive text generation, and NDVI-based crop clustering using Python, PyTorch, and TensorFlow. Currently expanding expertise in Retrieval-Augmented Generation (RAG) and agentic AI workflows using LangChain and LangGraph.</p>
     </section>
 
-    <section id="experience">
+    <section id="experience" class="fade-in">
       <h2>Experience</h2>
       <div class="exp-card">
         <div class="exp-header">
@@ -65,7 +75,7 @@
       </div>
     </section>
 
-    <section id="projects">
+    <section id="projects" class="fade-in">
       <h2>Projects</h2>
       <div class="projects-grid">
 
@@ -116,7 +126,7 @@
       </div>
     </section>
 
-    <section id="skills">
+    <section id="skills" class="fade-in">
       <h2>Skills</h2>
       <div class="skills-grid">
         <div class="skill-group">
@@ -176,7 +186,7 @@
       </div>
     </section>
 
-    <section id="certifications">
+    <section id="certifications" class="fade-in">
       <h2>Certifications</h2>
       <div class="cert-list">
         <div class="cert-card">
@@ -197,7 +207,7 @@
       </div>
     </section>
 
-    <section id="contact">
+    <section id="contact" class="fade-in">
       <h2>Contact</h2>
       <p>Feel free to reach out for collaborations, research, or just to say hello.</p>
       <p class="contact-email">✉️ <a href="mailto:suryanshpratapsingh528@gmail.com">suryanshpratapsingh528@gmail.com</a></p>
@@ -209,6 +219,20 @@
   <footer>
     <p>Designed & built by Suryansh Pratap Singh &copy; 2026</p>
   </footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => {
+    observer.observe(el);
+  });
+</script>
 
 </body>
 </html>
